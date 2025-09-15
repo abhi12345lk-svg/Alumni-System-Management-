@@ -1,0 +1,1479 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+body {
+  background-color: #f4f7fc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.page {
+  display: none;
+  /* सभी pages hidden by default */
+}
+
+.page.active {
+  display: block;
+  /* सिर्फ active page visible */
+}
+
+canvas {
+  width: 100% !important;
+  height: 250px !important;
+}
+
+
+.main {
+  margin-left: 250px;
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================
+   DASHBOARD
+========================== */
+/* dashboard-extended.css (full-screen friendly) */
+/* paste the CSS from the previous message and add .full-screen-dashboard adjustments */
+
+/* assets/AdminDashboard/css/dashboard.css */
+/* ==========================
+   DASHBOARD - full screen friendly
+   ========================= */
+:root {
+  --bg: #f6f8fb;
+  --card: #fff;
+  --muted: #6b7280;
+  --accent: #0b63ff;
+  --radius: 12px;
+  --shadow: 0 12px 36px rgba(2, 6, 23, 0.06);
+  --gap: 16px;
+}
+
+* {
+  box-sizing: border-box
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: #0f172a
+}
+
+.page {
+  padding: 20px 28px
+}
+
+.full-screen-dashboard {
+  min-height: 100vh;
+  padding: 28px;
+}
+
+/* header */
+.dash-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px
+}
+
+.dash-header h3 {
+margin: 0;
+    font-size: 60px;
+    display: flex
+;
+    align-items: center;
+    gap: 10px;
+    color: blue;
+}
+
+.dash-sub {
+  color: var(--muted);
+  font-size: 13px
+}
+
+/* summary row */
+.summary-row {
+  display: flex;
+  gap: var(--gap);
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+  max-width: 1400px
+}
+
+.stat-card {
+  flex: 1 1 260px;
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: transform .18s, box-shadow .18s
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 48px rgba(2, 6, 23, 0.09)
+}
+
+.stat-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  background: rgba(11, 99, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: var(--accent)
+}
+
+.stat-body {
+  flex: 1
+}
+
+.stat-number {
+  font-size: 22px;
+  font-weight: 700
+}
+
+.stat-label {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+  font-weight: 600
+}
+
+.stat-meta {
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap
+}
+
+/* mid-grid */
+.mid-grid {
+  display: flex;
+  gap: var(--gap);
+  align-items: start;
+  max-width: 1400px
+}
+
+.charts-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap)
+}
+
+.side-col {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap)
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden
+}
+
+.card-head {
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(2, 6, 23, 0.04);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px
+}
+
+.card-body {
+  padding: 12px
+}
+
+/* canvas */
+canvas {
+  width: 100% !important;
+  height: 220px !important
+}
+
+/* quick links */
+.links-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px
+}
+
+.shortcut {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.04);
+  background: transparent;
+  cursor: pointer
+}
+
+.shortcut i {
+  font-size: 18px;
+  color: var(--accent);
+  width: 28px;
+  text-align: center
+}
+
+.shortcut span {
+  font-weight: 600;
+  color: #111827
+}
+
+/* small list */
+.small-list .recent-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 240px;
+  overflow: auto
+}
+
+.recent-list li {
+  padding: 10px;
+  border-bottom: 1px dashed rgba(2, 6, 23, 0.04);
+  display: flex;
+  gap: 10px;
+  align-items: flex-start
+}
+
+.recent-list .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 6px
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px
+}
+
+/* KPI row */
+.kpi-row {
+  display: flex;
+  gap: var(--gap);
+  margin-top: 18px;
+  max-width: 1400px;
+  flex-wrap: wrap
+}
+
+.kpi {
+  flex: 1 1 260px;
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 6px
+}
+
+.kpi-title {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600
+}
+
+.kpi-value {
+  font-size: 20px;
+  font-weight: 800
+}
+
+.kpi-trend {
+  font-size: 13px;
+  color: #10b981
+}
+
+/* responsive */
+@media (max-width:1100px) {
+  .mid-grid {
+    flex-direction: column
+  }
+
+  .side-col {
+    width: 100%
+  }
+}
+
+@media (max-width:520px) {
+  .summary-row {
+    flex-direction: column
+  }
+
+  .kpi-row {
+    flex-direction: column
+  }
+}
+
+/* small existing overrides you provided */
+#dashboard {
+  margin-left: 265px;
+  /* match your sidebar width, important so it doesn't overlap */
+  padding: 20px;
+  min-height: 100vh;
+  background: var(--bg);
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+  padding-left: 163px;
+}
+
+.dashboard-card {
+  border-radius: 20px;
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.dashboard-card h4 {
+  font-weight: bold;
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.bg-gradient-success {
+  background: linear-gradient(135deg, #22c55e, #15803d);
+}
+
+.bg-gradient-warning {
+  background: linear-gradient(135deg, #facc15, #ca8a04);
+  color: #000;
+}
+
+.bg-gradient-danger {
+  background: linear-gradient(135deg, #ef4444, #991b1b);
+}
+
+.icon-primary,
+.icon-success,
+.icon-warning,
+.icon-danger {
+  color: #fff !important;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Timeline */
+.timeline {
+  list-style: none;
+  padding: 0;
+}
+
+.timeline li {
+  padding: 10px 0 10px 30px;
+  border-left: 3px solid #ccc;
+  position: relative;
+}
+
+.timeline .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  position: absolute;
+  top: 12px;
+  left: -8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================
+   EVENTS
+========================== */
+#events {
+  margin-left: 260px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+}
+
+#events .card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(55px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+#events input:focus,
+#events textarea:focus {
+  border-color: #ffc107;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.7);
+}
+
+#events button:hover {
+  background: linear-gradient(45deg, #ffc107, #ff9800);
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.6);
+  transform: scale(1.05);
+}
+
+
+
+/* ==========================
+   ALUMNI CARDS
+========================== */
+#alumni {
+  padding: 24px 9px 100px 278px;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+}
+
+.alumni-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.alumni-card:hover {
+  transform: scale(1.05);
+}
+
+.alumni-img {
+  height: 300px;
+  object-fit: cover;
+}
+
+/* ==========================
+   JOB BOARD
+========================== */
+#jobboard {
+  margin-left: 260px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center fixed;
+}
+
+#jobFormContainer {
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #2563eb;
+  transition: 0.3s;
+}
+
+#jobFormContainer:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+#jobPostForm .form-control,
+#jobPostForm select,
+#jobPostForm textarea {
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: 0.3s;
+}
+
+#jobPostForm .form-control:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.3);
+  background: #fff;
+}
+
+#jobPostForm button[type="submit"] {
+  border-radius: 30px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border: none;
+  transition: 0.3s;
+}
+
+#jobPostForm button[type="submit"]:hover {
+  background: linear-gradient(135deg, #15803d, #16a34a);
+  box-shadow: 0 6px 18px rgba(22, 163, 74, 0.4);
+}
+
+/* Job Cards */
+#jobboard .card {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: 0.3s;
+}
+
+#jobboard .card:hover {
+  transform: translateY(-5px);
+}
+
+.job-card-title {
+  font-size: 18px;
+  color: #0f172a;
+}
+
+/* ==========================
+   FEEDBACK
+========================== */
+#feedback {
+  margin-left: 200px;
+  padding: 30px 0;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center fixed;
+}
+
+#feedback .card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+#feedback .card:hover {
+  transform: translateY(-5px);
+}
+
+/* ==========================
+   NEWS
+========================== */
+#news {
+  margin-left: 200px;
+  padding: 30px 0;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center fixed;
+}
+
+/* ==========================
+   GALLERY
+==========================
+/* ===== Safe Gallery CSS (non-intrusive) ===== */
+* {
+  box-sizing: border-box;
+}
+
+/* Gallery container — keep it in normal document flow */
+#gallery {
+  margin-left: 250px;
+  /* keep if you have fixed sidebar; else set to 0 */
+  padding: 28px 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center fixed;
+  background-size: cover;
+  /* DO NOT use display:flex here to avoid changing page flow */
+}
+
+/* Top controls: center within a max-width block */
+#gallery .top-controls,
+#gallery>.d-flex {
+  width: 100%;
+  max-width: 1200px;
+  /* center block width */
+  margin: 0 auto 18px auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 8px;
+}
+
+/* make sure input group doesn't shrink too much */
+#gallery .top-controls .input-group,
+#gallery>.d-flex .input-group {
+  min-width: 220px;
+}
+
+/* ===== Grid Layout (fixed 4 columns on large) ===== */
+.gallery-grid {
+  width: 100%;
+  max-width: 1200px;
+  /* 4 columns fit inside this */
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* 4 equal columns */
+  gap: 20px;
+  padding-bottom: 12px;
+}
+
+/* Keep grid-size classes but still 4 per row (they adjust column width implicitly) */
+.gallery-grid.grid-sm {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.gallery-grid.grid-md {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.gallery-grid.grid-lg {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ===== Gallery Card ===== */
+.gallery-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.06);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  cursor: pointer;
+}
+
+/* Slight lift on hover */
+.gallery-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.12);
+}
+
+/* Image area */
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  /* increased from 180px */
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+
+/* Caption */
+.caption {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  background: linear-gradient(180deg, #ffffff, #fbfbfb);
+  border-top: 1px solid rgba(15, 23, 42, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.caption i {
+  color: #2563eb;
+}
+
+/* Delete button */
+.gallery-item .delete-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px rgba(2, 6, 23, 0.06);
+}
+
+/* ===== Modal (overlay) ===== */
+.eg-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.eg-modal .eg-modal-content {
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  display: block;
+}
+
+#eg-modal-caption {
+  margin-top: 12px;
+  text-align: center;
+  color: #f1f1f1;
+  font-size: 16px;
+}
+
+#eg-modal-close {
+  position: fixed;
+  top: 18px;
+  right: 24px;
+  z-index: 10000;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* Empty results */
+.no-results {
+  text-align: center;
+  color: #6b7280;
+  padding: 18px 0;
+}
+
+/* ===== Responsive fallback ===== */
+@media (max-width: 1100px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 960px;
+  }
+}
+
+@media (max-width: 800px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 700px;
+  }
+
+  .gallery-item img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  #gallery {
+    margin-left: 0;
+    padding: 12px;
+  }
+
+  #gallery>.d-flex {
+    max-width: 100%;
+    padding: 6px 4px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    gap: 12px;
+  }
+
+  .gallery-item img {
+    height: 160px;
+  }
+
+  .caption {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+
+
+
+
+
+
+/* ===== Page Container ===== */
+.page {
+  display: none;
+  /* sabhi by default hidden */
+  margin-left: 260px;
+  /* sidebar ke liye space */
+  padding: 28px;
+  min-height: 100vh;
+  background: #f9fafb;
+  box-sizing: border-box;
+}
+
+/* active page hi dikhega */
+.page.active {
+  display: block;
+}
+
+/* Responsive sidebar ke liye */
+@media (max-width: 992px) {
+  .page {
+    margin-left: 0;
+    padding: 20px;
+  }
+}
+
+
+
+
+/* ==========================
+   DONATIONS
+========================== */
+
+/* Donations Page */
+#donations {
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: none;
+  /* override: hidden by default */
+}
+
+#donations.active {
+  display: block;
+  /* sirf tab show hoga jab active hoga */
+}
+
+/* Card */
+#donations .card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  border: 0;
+  margin-bottom: 24px;
+  width: 100%;
+  max-width: 900px;
+  /* 🔹 thoda chhota, professional look */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Card Body */
+#donations .card-body {
+  padding: 22px;
+}
+
+/* Donor List */
+#donations #recentDonors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.donor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 260px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.donor:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+.donor .avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+.donor .donor-info .name {
+  font-weight: 600;
+}
+
+.donor .donor-info .meta {
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
+/* Form */
+#donationForm input.form-control,
+#donationForm select.form-select {
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  padding: 10px 12px;
+}
+
+#donationForm input.form-control:focus,
+#donationForm select.form-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .15);
+}
+
+/* Submit Button */
+#donationForm .btn-success {
+  background: linear-gradient(90deg, #16a34a, #059669);
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 600;
+  width: 100%;
+}
+
+/* Table */
+#donations table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+#donations table thead th {
+  background: rgba(2, 6, 23, 0.05);
+  font-weight: 700;
+  padding: 12px;
+  border-bottom: 2px solid rgba(15, 23, 42, 0.1);
+}
+
+#donations table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  font-size: 0.95rem;
+}
+
+#donations table tbody tr:hover td {
+  background: rgba(59, 130, 246, 0.05);
+}
+
+
+
+
+
+#alumniDir {
+  margin-left: 250px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+}
+
+#students {
+  margin-left: 250px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+}
+
+#staff {
+  margin-left: 250px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+}
+
+#admins {
+  margin-left: 250px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+}
+
+
+
+
+
+/* Friends Circles - updated styles */
+/* Enhanced profile-card styles: shadows, transitions, icons, hover glow */
+/* Friends Circles Enhanced Text Styles */
+/* Friends Circles - final CSS (use as friends.css) */
+
+#friends {
+  margin-left: 250px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.98);
+}
+
+/* Profile card */
+.profile-card {
+  border-radius: 14px;
+  padding: 18px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-height: 220px;
+  transition: transform .18s cubic-bezier(.2, .9, .3, 1), box-shadow .18s ease, border-color .18s ease;
+  box-shadow: 0 6px 18px rgba(10, 20, 30, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(16, 24, 40, 0.04);
+  position: relative;
+}
+
+/* hover */
+.profile-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 18px 48px rgba(10, 20, 30, 0.14);
+  border-color: rgba(0, 123, 255, 0.12);
+}
+
+.profile-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, rgba(0, 123, 255, 0.85), rgba(102, 51, 153, 0.85));
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: transform .2s ease, opacity .2s ease;
+}
+
+.profile-card:hover::before {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.profile-photo {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  background: #f8f9fb;
+  transition: transform .18s ease;
+}
+
+.profile-card:hover .profile-photo {
+  transform: scale(1.03);
+}
+
+/* fallback */
+.no-photo {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f2f5;
+  color: #789;
+  font-weight: 700;
+  border: 2px dashed #e6e9ef;
+}
+
+/* text */
+.profile-card h6 {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.meta {
+  font-size: 0.90rem;
+  color: #444;
+}
+
+.small-muted {
+  font-size: 0.86rem;
+  color: #666;
+}
+
+.bio {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.45;
+  max-height: 72px;
+  overflow: hidden;
+}
+
+.salary {
+  font-size: 0.95rem;
+  color: #111;
+  font-weight: 600;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  background: rgba(255, 255, 255, 0.98);
+  font-size: 0.9rem;
+  color: #0b5ed7;
+  text-decoration: none;
+  transition: background .14s ease, transform .12s ease, box-shadow .14s ease;
+  cursor: pointer;
+}
+
+.icon-btn:hover {
+  background: linear-gradient(180deg, rgba(0, 123, 255, 0.06), rgba(0, 123, 255, 0.02));
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.06);
+}
+
+.icon-btn[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* circle badge */
+.circle-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(0, 123, 255, 0.08);
+  color: #0b5ed7;
+  margin-top: 4px;
+}
+
+/* results area */
+#resultsWrap {
+  max-height: 650px;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+#profilesList .col-md-6 {
+  display: flex;
+}
+
+#profilesList .col-md-6>.profile-card {
+  width: 100%;
+}
+
+/* responsive */
+@media (max-width:991px) {
+  #friends {
+    margin-left: 0;
+    padding: 16px;
+    background-attachment: scroll;
+  }
+
+  .profile-photo,
+  .no-photo {
+    width: 110px;
+    height: 110px;
+  }
+
+  .profile-card {
+    min-height: 200px;
+  }
+}
+
+@media (max-width:576px) {
+
+  .profile-photo,
+  .no-photo {
+    width: 84px;
+    height: 84px;
+  }
+
+  #profilesList .col-md-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+
+/* small UI improvements for Friends area */
+.profile-card {
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+}
+
+.small-muted {
+  color: #616161;
+  font-size: .9rem;
+}
+
+.list-group-item {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.card h6 {
+  font-weight: 700;
+}
+
+.badge.bg-success {
+  background: #198754;
+  color: #fff;
+  padding: .35rem .5rem;
+  border-radius: 6px;
+}
+
+.badge.bg-secondary {
+  background: #6c757d;
+  color: #fff;
+  padding: .35rem .5rem;
+  border-radius: 6px;
+}
+
+/* ===== PROFILE - professional style ===== */
+.profile-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  border-radius: 14px;
+  padding: 22px;
+  max-width: 980px;
+  margin: 28px auto;
+  box-shadow: 0 12px 40px rgba(12, 20, 40, 0.08);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.profile-card.pro-card-elevate:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 60px rgba(12, 20, 40, 0.12);
+}
+
+.pro-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.pro-title h2 {
+  font-size: 22px;
+  margin: 0;
+  color: #0b63ff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pro-sub {
+  margin: 4px 0 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* grid layout */
+.pro-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+@media (max-width:880px) {
+  .pro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pro-avatar-col {
+    order: -1;
+  }
+}
+
+/* avatar column */
+.avatar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.preview-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: 0 8px 26px rgba(10, 20, 40, 0.08);
+  background: #f3f6ff;
+}
+
+.avatar-upload {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 99, 255, 0.12);
+  background: linear-gradient(90deg, #fff, #f6fbff);
+  color: #0b63ff;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.avatar-upload i {
+  font-size: 14px;
+}
+
+/* visually hide but keep accessible */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+  border: 0;
+  padding: 0;
+  margin: -1px;
+}
+
+/* form inputs */
+.profile-form .form-group {
+  margin-bottom: 14px;
+}
+
+.profile-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #111827;
+  font-size: 14px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  font-size: 15px;
+  transition: box-shadow .15s, border-color .15s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #0b63ff;
+  box-shadow: 0 6px 18px rgba(11, 99, 255, 0.08);
+}
+
+/* two-column small fields */
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row .half {
+  flex: 1;
+}
+
+/* bio char count */
+.char-count {
+  text-align: right;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 6px;
+}
+
+/* buttons */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.btn-update {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #0b63ff, #2a7bff);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(11, 99, 255, 0.12);
+}
+
+.btn-update:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px rgba(11, 99, 255, 0.14);
+}
+
+.btn-cancel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #e6e9ef;
+  background: #fff;
+  color: #374151;
+  text-decoration: none;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* small screens */
+@media (max-width:520px) {
+  .preview-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .profile-card {
+    padding: 16px;
+    margin: 14px;
+  }
+
+  .pro-sub {
+    font-size: 13px;
+  }
+}
+
+/* Page system safety (keep these in global CSS) */
+.page {
+  display: none !important;
+}
+
+/* hide all pages by default */
+.page.active {
+  display: block !important;
+}
+
+/* show only active page */
+
+#profile {
+  margin-left: 250px;
+  padding: 20px;
+  min-height: 100vh;
+  background: url('../../images/902969-southwest-missouris-event-planning-guide.jpg') no-repeat center center/cover fixed;
+
+}
