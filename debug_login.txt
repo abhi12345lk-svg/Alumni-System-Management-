@@ -1,0 +1,30 @@
+2025-09-08 17:50:42 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-08 17:50:42 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-08 17:51:27 | Attempt: type=alumni email=abhi12345lk@gmail.com pwd_len=5
+2025-09-08 17:51:27 | FAIL: credentials didn't match
+2025-09-08 17:51:35 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-08 17:51:35 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-08 18:07:37 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-08 18:07:37 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-09 13:22:14 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-09 13:22:14 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-09 20:06:28 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-09 20:06:28 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 14:45:23 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 14:45:23 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 14:47:09 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 14:47:09 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 14:54:44 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 14:54:44 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 15:00:53 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 15:00:53 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 15:01:04 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 15:01:04 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 15:03:50 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 15:03:50 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 15:04:04 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 15:04:04 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 15:10:16 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 15:10:16 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
+2025-09-10 15:10:53 | Attempt: type=admin email=abhi12345lk@gmail.com pwd_len=5
+2025-09-10 15:10:53 | SUCCESS: admin logged in (abhi12345lk@gmail.com)
